@@ -1,0 +1,16 @@
+UNIX COMMANDS NOTES
+
+1. pwd        - Shows current directory
+2. ls         - Lists files and folders
+3. cd         - Change directory
+4. mkdir      - Create a directory
+5. rmdir      - Remove empty directory
+6. touch      - Create a file
+7. rm         - Remove files or folders
+8. cp         - Copy files
+9. mv         - Move or rename files
+10. cat       - Display file content
+11. nano      - Open file editor
+12. clear     - Clear terminal
+13. whoami    - Show current user
+14. uname     - System information
